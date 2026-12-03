@@ -1,24 +1,15 @@
 {
   "site": "sc-domain:twocraftygays.com",
-  "startDate": "2025-11-30",
-  "endDate": "2026-11-29",
-  "lastUpdated": "2026-12-02",
+  "startDate": "2025-12-01",
+  "endDate": "2026-11-30",
+  "lastUpdated": "2026-12-03",
   "summary": {
-    "clicks": 2290,
-    "impressions": 53168,
-    "ctr": 0.04307102016250376,
-    "position": 7.494545591333133
+    "clicks": 2303,
+    "impressions": 53431,
+    "ctr": 0.04310231887855365,
+    "position": 7.488648911680485
   },
   "daily": [
-    {
-      "keys": [
-        "2025-11-30"
-      ],
-      "clicks": 0,
-      "impressions": 87,
-      "ctr": 0,
-      "position": 11.735632183908047
-    },
     {
       "keys": [
         "2025-12-01"
@@ -3294,6 +3285,15 @@
       "impressions": 403,
       "ctr": 0.02977667493796526,
       "position": 7.739454094292804
+    },
+    {
+      "keys": [
+        "2026-11-30"
+      ],
+      "clicks": 13,
+      "impressions": 350,
+      "ctr": 0.037142857142857144,
+      "position": 7.648571428571429
     }
   ],
   "queries": [
@@ -3301,18 +3301,18 @@
       "keys": [
         "two crafty gays"
       ],
-      "clicks": 327,
-      "impressions": 375,
-      "ctr": 0.872,
+      "clicks": 328,
+      "impressions": 376,
+      "ctr": 0.8723404255319149,
       "position": 1
     },
     {
       "keys": [
         "twocraftygays"
       ],
-      "clicks": 193,
-      "impressions": 217,
-      "ctr": 0.8894009216589862,
+      "clicks": 197,
+      "impressions": 221,
+      "ctr": 0.8914027149321267,
       "position": 1
     },
     {
@@ -3320,9 +3320,9 @@
         "backstreet boys temporary tattoos"
       ],
       "clicks": 25,
-      "impressions": 160,
-      "ctr": 0.15625,
-      "position": 2.73125
+      "impressions": 161,
+      "ctr": 0.15527950310559005,
+      "position": 2.7391304347826084
     },
     {
       "keys": [
@@ -3437,9 +3437,9 @@
         "backstreet boys tattoo"
       ],
       "clicks": 3,
-      "impressions": 27,
-      "ctr": 0.1111111111111111,
-      "position": 8.185185185185185
+      "impressions": 28,
+      "ctr": 0.10714285714285714,
+      "position": 8.464285714285715
     },
     {
       "keys": [
@@ -3464,9 +3464,9 @@
         "hilary duff ornament"
       ],
       "clicks": 3,
-      "impressions": 90,
-      "ctr": 0.03333333333333333,
-      "position": 3.5555555555555554
+      "impressions": 91,
+      "ctr": 0.03296703296703297,
+      "position": 3.5714285714285716
     },
     {
       "keys": [
@@ -3554,9 +3554,9 @@
         "hilary duff christmas ornament"
       ],
       "clicks": 2,
-      "impressions": 29,
-      "ctr": 0.06896551724137931,
-      "position": 3.310344827586207
+      "impressions": 30,
+      "ctr": 0.06666666666666667,
+      "position": 3.2666666666666666
     },
     {
       "keys": [
@@ -3572,9 +3572,9 @@
         "hilary duff hat"
       ],
       "clicks": 2,
-      "impressions": 150,
-      "ctr": 0.013333333333333334,
-      "position": 10.913333333333334
+      "impressions": 151,
+      "ctr": 0.013245033112582781,
+      "position": 10.900662251655628
     },
     {
       "keys": [
@@ -3860,9 +3860,9 @@
         "hannah montana tumbler"
       ],
       "clicks": 1,
-      "impressions": 92,
-      "ctr": 0.010869565217391304,
-      "position": 7.532608695652174
+      "impressions": 90,
+      "ctr": 0.011111111111111112,
+      "position": 7.477777777777778
     },
     {
       "keys": [
@@ -3887,9 +3887,9 @@
         "high school musical merch"
       ],
       "clicks": 1,
-      "impressions": 11,
-      "ctr": 0.09090909090909091,
-      "position": 7.818181818181818
+      "impressions": 15,
+      "ctr": 0.06666666666666667,
+      "position": 7.533333333333333
     },
     {
       "keys": [
@@ -4058,9 +4058,9 @@
         "jonas brothers air freshener"
       ],
       "clicks": 1,
-      "impressions": 121,
-      "ctr": 0.008264462809917356,
-      "position": 8.867768595041323
+      "impressions": 118,
+      "ctr": 0.00847457627118644,
+      "position": 8.881355932203391
     },
     {
       "keys": [
@@ -4121,9 +4121,9 @@
         "nsync christmas shirt"
       ],
       "clicks": 1,
-      "impressions": 62,
-      "ctr": 0.016129032258064516,
-      "position": 3.661290322580645
+      "impressions": 64,
+      "ctr": 0.015625,
+      "position": 3.640625
     },
     {
       "keys": [
@@ -4805,9 +4805,9 @@
         "backstreet boys button pins"
       ],
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 19,
       "ctr": 0,
-      "position": 7.444444444444445
+      "position": 7.578947368421052
     },
     {
       "keys": [
@@ -5378,10 +5378,19 @@
     },
     {
       "keys": [
+        "britney spears christmas shirt"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "keys": [
         "britney spears christmas sweater"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
       "position": 3
     },
@@ -5426,9 +5435,9 @@
         "britney spears keychain"
       ],
       "clicks": 0,
-      "impressions": 43,
+      "impressions": 47,
       "ctr": 0,
-      "position": 8.511627906976745
+      "position": 8.042553191489361
     },
     {
       "keys": [
@@ -5552,9 +5561,9 @@
         "britney spears stockings"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 3.75
+      "position": 5
     },
     {
       "keys": [
@@ -5570,9 +5579,9 @@
         "britney spears tote bag"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 2.25
+      "position": 2.2
     },
     {
       "keys": [
@@ -5705,9 +5714,9 @@
         "cadet kelly hat"
       ],
       "clicks": 0,
-      "impressions": 64,
+      "impressions": 66,
       "ctr": 0,
-      "position": 4.34375
+      "position": 4.333333333333334
     },
     {
       "keys": [
@@ -5768,9 +5777,9 @@
         "camp rock bag"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 2
+      "position": 1.6666666666666665
     },
     {
       "keys": [
@@ -5795,36 +5804,36 @@
         "camp rock gifts"
       ],
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 4.8
+      "position": 4.636363636363637
     },
     {
       "keys": [
         "camp rock merch"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 3
+      "position": 3.5
     },
     {
       "keys": [
         "camp rock notebook"
       ],
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 7
+      "position": 7.125
     },
     {
       "keys": [
         "camp rock ornament"
       ],
       "clicks": 0,
-      "impressions": 27,
+      "impressions": 29,
       "ctr": 0,
-      "position": 8.814814814814815
+      "position": 8.586206896551724
     },
     {
       "keys": [
@@ -5945,15 +5954,6 @@
     },
     {
       "keys": [
-        "carnival cruise cups"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 24
-    },
-    {
-      "keys": [
         "carnival cruise cups for sale"
       ],
       "clicks": 0,
@@ -6011,9 +6011,9 @@
         "casper blanket"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 3
+      "position": 5.5
     },
     {
       "keys": [
@@ -6032,6 +6032,15 @@
       "impressions": 7,
       "ctr": 0,
       "position": 8
+    },
+    {
+      "keys": [
+        "cd christmas decorations"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
     },
     {
       "keys": [
@@ -6074,9 +6083,9 @@
         "cd ornaments"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 6,
       "ctr": 0,
-      "position": 2
+      "position": 2.333333333333333
     },
     {
       "keys": [
@@ -6119,9 +6128,9 @@
         "celebrity cruise lanyard"
       ],
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 5,
       "ctr": 0,
-      "position": 13
+      "position": 13.6
     },
     {
       "keys": [
@@ -6134,21 +6143,12 @@
     },
     {
       "keys": [
-        "celebrity cruise luggage tags"
-      ],
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 29
-    },
-    {
-      "keys": [
         "celebrity cruises lanyard"
       ],
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 7,
       "ctr": 0,
-      "position": 12
+      "position": 12.571428571428571
     },
     {
       "keys": [
@@ -6242,6 +6242,15 @@
     },
     {
       "keys": [
+        "cheetah girls car"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "keys": [
         "cheetah girls colors"
       ],
       "clicks": 0,
@@ -6305,6 +6314,15 @@
     },
     {
       "keys": [
+        "cher prayer candle"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "keys": [
         "cher sanctuary items"
       ],
       "clicks": 0,
@@ -6320,6 +6338,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 3
+    },
+    {
+      "keys": [
+        "christmas ornaments"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
     },
     {
       "keys": [
@@ -6596,9 +6623,9 @@
         "cup y2k"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 19.666666666666668
+      "position": 20.5
     },
     {
       "keys": [
@@ -7304,15 +7331,6 @@
     },
     {
       "keys": [
-        "disney cruise line luggage tag"
-      ],
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 37.5
-    },
-    {
-      "keys": [
         "disney cruise line shirt"
       ],
       "clicks": 0,
@@ -7451,9 +7469,9 @@
         "disney original channel merch that's so raven"
       ],
       "clicks": 0,
-      "impressions": 196,
+      "impressions": 197,
       "ctr": 0,
-      "position": 9.892857142857142
+      "position": 9.898477157360405
     },
     {
       "keys": [
@@ -7586,18 +7604,27 @@
         "dolly parton hoodie"
       ],
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0,
-      "position": 23
+      "position": 23.666666666666668
+    },
+    {
+      "keys": [
+        "dolly parton hoodies"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 29
     },
     {
       "keys": [
         "dolly parton shirt"
       ],
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 29,
       "ctr": 0,
-      "position": 10.714285714285714
+      "position": 10.655172413793103
     },
     {
       "keys": [
@@ -7700,6 +7727,15 @@
     },
     {
       "keys": [
+        "donde lo venden"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
         "double wonderful shirt"
       ],
       "clicks": 0,
@@ -7796,6 +7832,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 3
+    },
+    {
+      "keys": [
+        "duff vintage"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
     },
     {
       "keys": [
@@ -7988,6 +8033,15 @@
     },
     {
       "keys": [
+        "freakies magnets"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "keys": [
         "freaky air friday"
       ],
       "clicks": 0,
@@ -8009,9 +8063,9 @@
         "fridge magnet that plays music"
       ],
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 25,
       "ctr": 0,
-      "position": 7.916666666666667
+      "position": 7.84
     },
     {
       "keys": [
@@ -8123,6 +8177,15 @@
     },
     {
       "keys": [
+        "george washington military academy cadet kelly"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 66
+    },
+    {
+      "keys": [
         "ggd"
       ],
       "clicks": 0,
@@ -8150,6 +8213,15 @@
     },
     {
       "keys": [
+        "good witch shirt"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
         "good witch sweatshirt"
       ],
       "clicks": 0,
@@ -8162,7 +8234,7 @@
         "goofy movie christmas"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
       "position": 1
     },
@@ -8378,9 +8450,9 @@
         "hannah montana anniversary"
       ],
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 19,
       "ctr": 0,
-      "position": 8.066666666666666
+      "position": 7.2105263157894735
     },
     {
       "keys": [
@@ -8495,9 +8567,9 @@
         "hannah montana christmas ornament"
       ],
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 16,
       "ctr": 0,
-      "position": 7.4
+      "position": 7.3125
     },
     {
       "keys": [
@@ -8900,9 +8972,9 @@
         "hannah montana stocking"
       ],
       "clicks": 0,
-      "impressions": 32,
+      "impressions": 36,
       "ctr": 0,
-      "position": 4.9375
+      "position": 4.861111111111111
     },
     {
       "keys": [
@@ -9206,9 +9278,9 @@
         "high school musical blanket"
       ],
       "clicks": 0,
-      "impressions": 38,
+      "impressions": 39,
       "ctr": 0,
-      "position": 6.2105263157894735
+      "position": 6.333333333333333
     },
     {
       "keys": [
@@ -9233,9 +9305,9 @@
         "high school musical christmas ornament"
       ],
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 13,
       "ctr": 0,
-      "position": 2.2727272727272725
+      "position": 2.230769230769231
     },
     {
       "keys": [
@@ -9314,9 +9386,9 @@
         "high school musical ornament"
       ],
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 27,
       "ctr": 0,
-      "position": 3.7083333333333335
+      "position": 3.740740740740741
     },
     {
       "keys": [
@@ -9521,9 +9593,9 @@
         "hilary duff 2005 tour shirt"
       ],
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 23,
       "ctr": 0,
-      "position": 8.181818181818182
+      "position": 8.130434782608695
     },
     {
       "keys": [
@@ -9566,9 +9638,9 @@
         "hilary duff air freshener"
       ],
       "clicks": 0,
-      "impressions": 33,
+      "impressions": 34,
       "ctr": 0,
-      "position": 9.545454545454545
+      "position": 9.352941176470589
     },
     {
       "keys": [
@@ -10304,9 +10376,9 @@
         "hilary duff sign"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 15.666666666666666
+      "position": 13.75
     },
     {
       "keys": [
@@ -10340,18 +10412,18 @@
         "hilary duff star shirt"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 12
+      "position": 9.75
     },
     {
       "keys": [
         "hilary duff star top"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 7.5
+      "position": 8.333333333333332
     },
     {
       "keys": [
@@ -10682,9 +10754,9 @@
         "hillary duff hat"
       ],
       "clicks": 0,
-      "impressions": 35,
+      "impressions": 36,
       "ctr": 0,
-      "position": 9.228571428571428
+      "position": 9.305555555555555
     },
     {
       "keys": [
@@ -10763,9 +10835,9 @@
         "hit clips keychain"
       ],
       "clicks": 0,
-      "impressions": 110,
+      "impressions": 112,
       "ctr": 0,
-      "position": 10.60909090909091
+      "position": 10.598214285714286
     },
     {
       "keys": [
@@ -11357,9 +11429,9 @@
         "jonas brothers magnet"
       ],
       "clicks": 0,
-      "impressions": 40,
+      "impressions": 41,
       "ctr": 0,
-      "position": 10.675
+      "position": 10.731707317073171
     },
     {
       "keys": [
@@ -11618,9 +11690,9 @@
         "lady gaga candle"
       ],
       "clicks": 0,
-      "impressions": 29,
+      "impressions": 30,
       "ctr": 0,
-      "position": 21.689655172413794
+      "position": 21.166666666666668
     },
     {
       "keys": [
@@ -11789,9 +11861,9 @@
         "lizzie mcguire blanket"
       ],
       "clicks": 0,
-      "impressions": 84,
+      "impressions": 87,
       "ctr": 0,
-      "position": 5.321428571428571
+      "position": 5.310344827586207
     },
     {
       "keys": [
@@ -12014,9 +12086,9 @@
         "lizzie mcguire mug"
       ],
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 12,
       "ctr": 0,
-      "position": 7.909090909090909
+      "position": 7.666666666666667
     },
     {
       "keys": [
@@ -12923,9 +12995,9 @@
         "miley cyrus blanket"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 13.75
+      "position": 13.6
     },
     {
       "keys": [
@@ -12986,9 +13058,9 @@
         "moana luggage tag"
       ],
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 23,
       "ctr": 0,
-      "position": 10.541666666666666
+      "position": 10.608695652173912
     },
     {
       "keys": [
@@ -13004,9 +13076,9 @@
         "montana starbucks mug"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 12
+      "position": 8
     },
     {
       "keys": [
@@ -13016,6 +13088,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 9
+    },
+    {
+      "keys": [
+        "most wanted tshirt"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
     },
     {
       "keys": [
@@ -13094,9 +13175,9 @@
         "musical magnet"
       ],
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 21,
       "ctr": 0,
-      "position": 6.176470588235294
+      "position": 5.9523809523809526
     },
     {
       "keys": [
@@ -13238,9 +13319,9 @@
         "nsync ornament"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 11.8
+      "position": 11.666666666666666
     },
     {
       "keys": [
@@ -13289,6 +13370,15 @@
     },
     {
       "keys": [
+        "nsync xmas sweater"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 39.5
+    },
+    {
+      "keys": [
         "old high school musical merch"
       ],
       "clicks": 0,
@@ -13313,6 +13403,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 16
+    },
+    {
+      "keys": [
+        "ornament vinyl"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
     },
     {
       "keys": [
@@ -13394,6 +13493,15 @@
       "impressions": 11,
       "ctr": 0,
       "position": 21.818181818181817
+    },
+    {
+      "keys": [
+        "personalized disney gifts for adults"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
     },
     {
       "keys": [
@@ -13562,9 +13670,9 @@
         "prada spiral notebook"
       ],
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 21,
       "ctr": 0,
-      "position": 9.75
+      "position": 9.571428571428571
     },
     {
       "keys": [
@@ -13625,9 +13733,9 @@
         "princess cruise luggage tags"
       ],
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 5,
       "ctr": 0,
-      "position": 31.285714285714285
+      "position": 30
     },
     {
       "keys": [
@@ -13670,9 +13778,9 @@
         "princess diaries gifts"
       ],
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 7.714285714285714
+      "position": 7.25
     },
     {
       "keys": [
@@ -13760,9 +13868,9 @@
         "princess luggage tags"
       ],
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 8,
       "ctr": 0,
-      "position": 33.2
+      "position": 33.125
     },
     {
       "keys": [
@@ -13832,9 +13940,9 @@
         "record ornament"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 6
+      "position": 5.833333333333333
     },
     {
       "keys": [
@@ -14282,9 +14390,9 @@
         "spice girls ornament"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 7.4
+      "position": 7.166666666666667
     },
     {
       "keys": [
@@ -14597,9 +14705,9 @@
         "tarzan christmas ornament"
       ],
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 15,
       "ctr": 0,
-      "position": 10.6
+      "position": 10.133333333333333
     },
     {
       "keys": [
@@ -14666,6 +14774,15 @@
     },
     {
       "keys": [
+        "that's so raven christmas"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
         "that's so raven clothes"
       ],
       "clicks": 0,
@@ -14723,9 +14840,9 @@
         "that's so raven outfits"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 5.5
+      "position": 6.666666666666667
     },
     {
       "keys": [
@@ -14735,6 +14852,15 @@
       "impressions": 7,
       "ctr": 0,
       "position": 5.428571428571429
+    },
+    {
+      "keys": [
+        "thats so raven christmas"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 1
     },
     {
       "keys": [
@@ -15071,6 +15197,15 @@
     },
     {
       "keys": [
+        "twins phone case"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 34
+    },
+    {
+      "keys": [
         "two craft"
       ],
       "clicks": 0,
@@ -15092,9 +15227,9 @@
         "two crafty capers"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 20.75
+      "position": 19.4
     },
     {
       "keys": [
@@ -15209,9 +15344,9 @@
         "vintage britney spears shirt"
       ],
       "clicks": 0,
-      "impressions": 79,
+      "impressions": 80,
       "ctr": 0,
-      "position": 8.911392405063292
+      "position": 8.9
     },
     {
       "keys": [
@@ -15308,9 +15443,9 @@
         "vinyl record christmas ornaments"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 7,
       "ctr": 0,
-      "position": 1.75
+      "position": 3.5714285714285716
     },
     {
       "keys": [
@@ -15758,18 +15893,18 @@
         "wizards of waverly place merchandise"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 5
+      "position": 7.5
     },
     {
       "keys": [
         "wizards of waverly place shirt"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 9.2
+      "position": 9.166666666666666
     },
     {
       "keys": [
@@ -16092,37 +16227,37 @@
       "keys": [
         "https://www.twocraftygays.com/"
       ],
-      "clicks": 915,
-      "impressions": 20016,
-      "ctr": 0.045713429256594725,
-      "position": 6.7082833733013585
+      "clicks": 920,
+      "impressions": 20111,
+      "ctr": 0.04574610909452538,
+      "position": 6.702948635075332
     },
     {
       "keys": [
         "https://www.twocraftygays.com/product-page/backstreet-boys-musical-magnet"
       ],
-      "clicks": 171,
-      "impressions": 2036,
-      "ctr": 0.08398821218074656,
-      "position": 6.523084479371317
+      "clicks": 174,
+      "impressions": 2043,
+      "ctr": 0.08516886930983847,
+      "position": 6.514929025942242
     },
     {
       "keys": [
         "https://www.twocraftygays.com/product-page/backstreet-boys-musical-magnet-backstreet-s-back"
       ],
       "clicks": 139,
-      "impressions": 2131,
-      "ctr": 0.0652275926794932,
-      "position": 6.97184420459878
+      "impressions": 2133,
+      "ctr": 0.06516643225503985,
+      "position": 6.971401781528364
     },
     {
       "keys": [
         "https://www.twocraftygays.com/product-page/britney-spears-musical-magnet"
       ],
       "clicks": 134,
-      "impressions": 1019,
-      "ctr": 0.13150147203140333,
-      "position": 5.215897939156036
+      "impressions": 1021,
+      "ctr": 0.13124387855044076,
+      "position": 5.207639569049951
     },
     {
       "keys": [
@@ -16138,18 +16273,18 @@
         "https://www.twocraftygays.com/product-page/backstreet-boys-temporary-tattoos"
       ],
       "clicks": 65,
-      "impressions": 685,
-      "ctr": 0.0948905109489051,
-      "position": 5.248175182481752
+      "impressions": 688,
+      "ctr": 0.09447674418604651,
+      "position": 5.2645348837209305
     },
     {
       "keys": [
         "https://www.twocraftygays.com/category/hd-inspired"
       ],
       "clicks": 48,
-      "impressions": 643,
-      "ctr": 0.07465007776049767,
-      "position": 2.9564541213063764
+      "impressions": 646,
+      "ctr": 0.07430340557275542,
+      "position": 2.947368421052632
     },
     {
       "keys": [
@@ -16162,21 +16297,21 @@
     },
     {
       "keys": [
+        "https://www.twocraftygays.com/product-page/jonas-brothers-musical-magnet"
+      ],
+      "clicks": 16,
+      "impressions": 429,
+      "ctr": 0.037296037296037296,
+      "position": 6.843822843822844
+    },
+    {
+      "keys": [
         "https://www.twocraftygays.com/product-page/hilary-duff-so-yesterday-shirt-tie-dye"
       ],
       "clicks": 15,
       "impressions": 365,
       "ctr": 0.0410958904109589,
       "position": 5.6219178082191785
-    },
-    {
-      "keys": [
-        "https://www.twocraftygays.com/product-page/jonas-brothers-musical-magnet"
-      ],
-      "clicks": 15,
-      "impressions": 414,
-      "ctr": 0.036231884057971016,
-      "position": 6.879227053140097
     },
     {
       "keys": [
@@ -16210,18 +16345,18 @@
         "https://www.twocraftygays.com/category/shirts"
       ],
       "clicks": 11,
-      "impressions": 1067,
-      "ctr": 0.010309278350515464,
-      "position": 2.407685098406748
+      "impressions": 1072,
+      "ctr": 0.010261194029850746,
+      "position": 2.4011194029850746
     },
     {
       "keys": [
         "https://www.twocraftygays.com/product-page/hannah-montana-temporary-tattoos"
       ],
       "clicks": 10,
-      "impressions": 114,
-      "ctr": 0.08771929824561403,
-      "position": 6.315789473684211
+      "impressions": 115,
+      "ctr": 0.08695652173913043,
+      "position": 6.28695652173913
     },
     {
       "keys": [
@@ -16264,36 +16399,36 @@
         "https://www.twocraftygays.com/category/pop-divas"
       ],
       "clicks": 9,
-      "impressions": 673,
-      "ctr": 0.01337295690936107,
-      "position": 3.698365527488856
+      "impressions": 678,
+      "ctr": 0.01327433628318584,
+      "position": 3.678466076696165
     },
     {
       "keys": [
         "https://www.twocraftygays.com/product-page/backstreet-boys-button-packs"
       ],
       "clicks": 9,
-      "impressions": 365,
-      "ctr": 0.024657534246575342,
-      "position": 10.386301369863014
+      "impressions": 367,
+      "ctr": 0.02452316076294278,
+      "position": 10.384196185286104
     },
     {
       "keys": [
         "https://www.twocraftygays.com/product-page/lizzie-mcguire-iphone-case"
       ],
       "clicks": 9,
-      "impressions": 468,
-      "ctr": 0.019230769230769232,
-      "position": 10.33974358974359
+      "impressions": 471,
+      "ctr": 0.01910828025477707,
+      "position": 10.343949044585987
     },
     {
       "keys": [
         "https://www.twocraftygays.com/product-page/camp-rock-2-musical-magnet"
       ],
       "clicks": 8,
-      "impressions": 47,
-      "ctr": 0.1702127659574468,
-      "position": 4.404255319148936
+      "impressions": 48,
+      "ctr": 0.16666666666666666,
+      "position": 4.354166666666666
     },
     {
       "keys": [
@@ -16318,9 +16453,9 @@
         "https://www.twocraftygays.com/product-page/the-devil-wears-prada-spiral-notebook"
       ],
       "clicks": 8,
-      "impressions": 185,
-      "ctr": 0.043243243243243246,
-      "position": 9.345945945945946
+      "impressions": 186,
+      "ctr": 0.043010752688172046,
+      "position": 9.327956989247312
     },
     {
       "keys": [
@@ -16363,9 +16498,9 @@
         "https://www.twocraftygays.com/product-page/britney-spears-christmas-stocking"
       ],
       "clicks": 6,
-      "impressions": 49,
-      "ctr": 0.12244897959183673,
-      "position": 2.4693877551020407
+      "impressions": 51,
+      "ctr": 0.11764705882352941,
+      "position": 2.5882352941176467
     },
     {
       "keys": [
@@ -16390,9 +16525,9 @@
         "https://www.twocraftygays.com/category/virgin-voyages"
       ],
       "clicks": 5,
-      "impressions": 319,
-      "ctr": 0.01567398119122257,
-      "position": 12.852664576802507
+      "impressions": 317,
+      "ctr": 0.015772870662460567,
+      "position": 12.876971608832807
     },
     {
       "keys": [
@@ -16435,9 +16570,9 @@
         "https://www.twocraftygays.com/product-page/hilary-duff-luck-or-something-20-oz-tumbler"
       ],
       "clicks": 5,
-      "impressions": 100,
-      "ctr": 0.05,
-      "position": 4.46
+      "impressions": 102,
+      "ctr": 0.049019607843137254,
+      "position": 4.5
     },
     {
       "keys": [
@@ -16471,9 +16606,9 @@
         "https://www.twocraftygays.com/category/bookmarks"
       ],
       "clicks": 4,
-      "impressions": 192,
-      "ctr": 0.020833333333333332,
-      "position": 8.151041666666668
+      "impressions": 193,
+      "ctr": 0.02072538860103627,
+      "position": 8.134715025906736
     },
     {
       "keys": [
@@ -16543,18 +16678,18 @@
         "https://www.twocraftygays.com/product-page/high-school-musical-christmas-long-sleeve-shirt"
       ],
       "clicks": 4,
-      "impressions": 41,
-      "ctr": 0.0975609756097561,
-      "position": 3.902439024390244
+      "impressions": 43,
+      "ctr": 0.09302325581395349,
+      "position": 4.023255813953488
     },
     {
       "keys": [
         "https://www.twocraftygays.com/product-page/hilary-duff-lucky-me-tour-ornament-2026"
       ],
       "clicks": 4,
-      "impressions": 127,
-      "ctr": 0.031496062992125984,
-      "position": 4.755905511811024
+      "impressions": 131,
+      "ctr": 0.030534351145038167,
+      "position": 4.702290076335878
     },
     {
       "keys": [
@@ -16678,18 +16813,18 @@
         "https://www.twocraftygays.com/product-page/cadet-kelly-stainless-steel-dog-tag-necklace"
       ],
       "clicks": 3,
-      "impressions": 50,
-      "ctr": 0.06,
-      "position": 3.48
+      "impressions": 51,
+      "ctr": 0.058823529411764705,
+      "position": 4.705882352941177
     },
     {
       "keys": [
         "https://www.twocraftygays.com/product-page/cheetah-girls-christmas-stocking"
       ],
       "clicks": 3,
-      "impressions": 22,
-      "ctr": 0.13636363636363635,
-      "position": 3.5454545454545454
+      "impressions": 25,
+      "ctr": 0.12,
+      "position": 3.64
     },
     {
       "keys": [
@@ -16741,9 +16876,9 @@
         "https://www.twocraftygays.com/product-page/hannah-montana-christmas-stocking"
       ],
       "clicks": 3,
-      "impressions": 180,
-      "ctr": 0.016666666666666666,
-      "position": 3.9611111111111112
+      "impressions": 185,
+      "ctr": 0.016216216216216217,
+      "position": 4.027027027027027
     },
     {
       "keys": [
@@ -16768,9 +16903,9 @@
         "https://www.twocraftygays.com/product-page/high-school-musical-drinking-glass"
       ],
       "clicks": 3,
-      "impressions": 137,
-      "ctr": 0.021897810218978103,
-      "position": 7.897810218978102
+      "impressions": 136,
+      "ctr": 0.022058823529411766,
+      "position": 7.897058823529412
     },
     {
       "keys": [
@@ -16867,18 +17002,18 @@
         "https://www.twocraftygays.com/category/britney-spears"
       ],
       "clicks": 2,
-      "impressions": 49,
-      "ctr": 0.04081632653061224,
-      "position": 11.714285714285714
+      "impressions": 50,
+      "ctr": 0.04,
+      "position": 11.7
     },
     {
       "keys": [
         "https://www.twocraftygays.com/category/candles"
       ],
       "clicks": 2,
-      "impressions": 39,
-      "ctr": 0.05128205128205128,
-      "position": 9.128205128205128
+      "impressions": 38,
+      "ctr": 0.05263157894736842,
+      "position": 9.078947368421053
     },
     {
       "keys": [
@@ -16905,7 +17040,7 @@
       "clicks": 2,
       "impressions": 286,
       "ctr": 0.006993006993006993,
-      "position": 2.1083916083916083
+      "position": 2.129370629370629
     },
     {
       "keys": [
@@ -16948,9 +17083,9 @@
         "https://www.twocraftygays.com/product-page/beauty-the-beast-musical-magnet"
       ],
       "clicks": 2,
-      "impressions": 149,
-      "ctr": 0.013422818791946308,
-      "position": 7.771812080536913
+      "impressions": 150,
+      "ctr": 0.013333333333333334,
+      "position": 7.746666666666667
     },
     {
       "keys": [
@@ -16975,9 +17110,9 @@
         "https://www.twocraftygays.com/product-page/camp-rock-2-cd-ornament"
       ],
       "clicks": 2,
-      "impressions": 76,
-      "ctr": 0.02631578947368421,
-      "position": 8.223684210526315
+      "impressions": 78,
+      "ctr": 0.02564102564102564,
+      "position": 8.23076923076923
     },
     {
       "keys": [
@@ -17011,9 +17146,9 @@
         "https://www.twocraftygays.com/product-page/cheetah-girls-christmas-long-sleeve-shirt"
       ],
       "clicks": 2,
-      "impressions": 22,
-      "ctr": 0.09090909090909091,
-      "position": 4.227272727272727
+      "impressions": 23,
+      "ctr": 0.08695652173913043,
+      "position": 4.173913043478261
     },
     {
       "keys": [
@@ -17056,27 +17191,27 @@
         "https://www.twocraftygays.com/product-page/disney-channel-throwback-plush-blanket-lizzie-mcguire"
       ],
       "clicks": 2,
-      "impressions": 54,
-      "ctr": 0.037037037037037035,
-      "position": 7.425925925925926
+      "impressions": 56,
+      "ctr": 0.03571428571428571,
+      "position": 7.607142857142857
     },
     {
       "keys": [
         "https://www.twocraftygays.com/product-page/disney-channel-throwback-plush-blanket-miley-cyrus"
       ],
       "clicks": 2,
-      "impressions": 40,
-      "ctr": 0.05,
-      "position": 8.775
+      "impressions": 41,
+      "ctr": 0.04878048780487805,
+      "position": 8.878048780487806
     },
     {
       "keys": [
         "https://www.twocraftygays.com/product-page/disney-channel-throwback-plush-blanket-that-s-so-raven"
       ],
       "clicks": 2,
-      "impressions": 70,
-      "ctr": 0.02857142857142857,
-      "position": 5.857142857142857
+      "impressions": 72,
+      "ctr": 0.027777777777777776,
+      "position": 5.791666666666667
     },
     {
       "keys": [
@@ -17092,18 +17227,18 @@
         "https://www.twocraftygays.com/product-page/hannah-montana-3-cd-air-freshener"
       ],
       "clicks": 2,
-      "impressions": 74,
-      "ctr": 0.02702702702702703,
-      "position": 6.054054054054054
+      "impressions": 76,
+      "ctr": 0.02631578947368421,
+      "position": 6.078947368421052
     },
     {
       "keys": [
         "https://www.twocraftygays.com/product-page/hannah-montana-forever-cd-air-freshener"
       ],
       "clicks": 2,
-      "impressions": 58,
-      "ctr": 0.034482758620689655,
-      "position": 5.862068965517241
+      "impressions": 60,
+      "ctr": 0.03333333333333333,
+      "position": 5.933333333333334
     },
     {
       "keys": [
@@ -17281,9 +17416,9 @@
         "https://www.twocraftygays.com/product-page/nsync-musical-magnet-home-for-christmas"
       ],
       "clicks": 2,
-      "impressions": 103,
-      "ctr": 0.019417475728155338,
-      "position": 7.718446601941747
+      "impressions": 105,
+      "ctr": 0.01904761904761905,
+      "position": 7.742857142857143
     },
     {
       "keys": [
@@ -17353,18 +17488,18 @@
         "https://www.twocraftygays.com/product-page/that-s-so-raven-christmas-stocking"
       ],
       "clicks": 2,
-      "impressions": 60,
-      "ctr": 0.03333333333333333,
-      "position": 4.983333333333333
+      "impressions": 64,
+      "ctr": 0.03125,
+      "position": 6.46875
     },
     {
       "keys": [
         "https://www.twocraftygays.com/product-page/the-cheetah-girls-cd-air-freshener"
       ],
       "clicks": 2,
-      "impressions": 11,
-      "ctr": 0.18181818181818182,
-      "position": 4.363636363636363
+      "impressions": 10,
+      "ctr": 0.2,
+      "position": 3.7
     },
     {
       "keys": [
@@ -17398,9 +17533,9 @@
         "https://twocraftygays.com/products/hannah-montana-iphone-case"
       ],
       "clicks": 1,
-      "impressions": 27,
-      "ctr": 0.037037037037037035,
-      "position": 8.481481481481481
+      "impressions": 26,
+      "ctr": 0.038461538461538464,
+      "position": 8.461538461538462
     },
     {
       "keys": [
@@ -17461,8 +17596,8 @@
         "https://twocraftygays.com/products/throwback-cd-coasters-backstreet-boys"
       ],
       "clicks": 1,
-      "impressions": 3,
-      "ctr": 0.3333333333333333,
+      "impressions": 2,
+      "ctr": 0.5,
       "position": 9
     },
     {
@@ -17587,18 +17722,18 @@
         "https://www.twocraftygays.com/category/all-products"
       ],
       "clicks": 1,
-      "impressions": 264,
-      "ctr": 0.003787878787878788,
-      "position": 2.0606060606060606
+      "impressions": 263,
+      "ctr": 0.0038022813688212928,
+      "position": 2
     },
     {
       "keys": [
         "https://www.twocraftygays.com/category/aly-aj"
       ],
       "clicks": 1,
-      "impressions": 124,
-      "ctr": 0.008064516129032258,
-      "position": 1.3387096774193548
+      "impressions": 128,
+      "ctr": 0.0078125,
+      "position": 1.328125
     },
     {
       "keys": [
@@ -17722,9 +17857,9 @@
         "https://www.twocraftygays.com/product-page/a-cinderella-story-shirt-sam-montgomery"
       ],
       "clicks": 1,
-      "impressions": 86,
-      "ctr": 0.011627906976744186,
-      "position": 6.790697674418604
+      "impressions": 87,
+      "ctr": 0.011494252873563218,
+      "position": 6.804597701149425
     },
     {
       "keys": [
@@ -17803,9 +17938,9 @@
         "https://www.twocraftygays.com/product-page/backstreet-boys-holographic-magnetic-bookmark-millennium"
       ],
       "clicks": 1,
-      "impressions": 16,
-      "ctr": 0.0625,
-      "position": 3.4375
+      "impressions": 17,
+      "ctr": 0.058823529411764705,
+      "position": 3.3529411764705883
     },
     {
       "keys": [
@@ -17857,9 +17992,27 @@
         "https://www.twocraftygays.com/product-page/britney-spears-button-packs"
       ],
       "clicks": 1,
-      "impressions": 77,
-      "ctr": 0.012987012987012988,
-      "position": 7.467532467532467
+      "impressions": 78,
+      "ctr": 0.01282051282051282,
+      "position": 7.435897435897436
+    },
+    {
+      "keys": [
+        "https://www.twocraftygays.com/product-page/britney-spears-cd-ornament-oops-i-did-it-again?utm_source=google&utm_medium=wix_google_feed&utm_campaign=freelistings"
+      ],
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 2.5
+    },
+    {
+      "keys": [
+        "https://www.twocraftygays.com/product-page/britney-spears-cd-ornament-oops-i-did-it-again?utm_source=google&utm_medium=wix_google_feed&utm_campaign=freelistings&com_cvv=8fb3d522dc163aeadb66e08cd7450cbbdddc64c6cf2e8891f6d48747c6d56d2c"
+      ],
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 4
     },
     {
       "keys": [
@@ -17920,9 +18073,9 @@
         "https://www.twocraftygays.com/product-page/buddy-the-elf-personalized-tumbler"
       ],
       "clicks": 1,
-      "impressions": 18,
-      "ctr": 0.05555555555555555,
-      "position": 14
+      "impressions": 17,
+      "ctr": 0.058823529411764705,
+      "position": 13.941176470588236
     },
     {
       "keys": [
@@ -17956,9 +18109,18 @@
         "https://www.twocraftygays.com/product-page/casper-meets-wendy-sweatshirt"
       ],
       "clicks": 1,
-      "impressions": 15,
-      "ctr": 0.06666666666666667,
-      "position": 7.133333333333334
+      "impressions": 16,
+      "ctr": 0.0625,
+      "position": 7.3125
+    },
+    {
+      "keys": [
+        "https://www.twocraftygays.com/product-page/characters-shirt"
+      ],
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 1
     },
     {
       "keys": [
@@ -17974,9 +18136,9 @@
         "https://www.twocraftygays.com/product-page/cheetah-girls-temporary-tattoos"
       ],
       "clicks": 1,
-      "impressions": 24,
-      "ctr": 0.041666666666666664,
-      "position": 7.708333333333333
+      "impressions": 29,
+      "ctr": 0.034482758620689655,
+      "position": 7.896551724137931
     },
     {
       "keys": [
@@ -18253,18 +18415,27 @@
         "https://www.twocraftygays.com/product-page/dolly-parton-tank-top"
       ],
       "clicks": 1,
-      "impressions": 10,
-      "ctr": 0.1,
-      "position": 16.8
+      "impressions": 11,
+      "ctr": 0.09090909090909091,
+      "position": 16.272727272727273
     },
     {
       "keys": [
         "https://www.twocraftygays.com/product-page/elle-woods-prayer-candle-from-legally-blonde"
       ],
       "clicks": 1,
-      "impressions": 36,
-      "ctr": 0.027777777777777776,
-      "position": 7.166666666666667
+      "impressions": 39,
+      "ctr": 0.02564102564102564,
+      "position": 6.948717948717949
+    },
+    {
+      "keys": [
+        "https://www.twocraftygays.com/product-page/eras-luggage-tag?utm_source=google&utm_medium=wix_google_feed&utm_campaign=freelistings"
+      ],
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 4
     },
     {
       "keys": [
@@ -18289,9 +18460,9 @@
         "https://www.twocraftygays.com/product-page/freaky-friday-musical-magnet"
       ],
       "clicks": 1,
-      "impressions": 9,
-      "ctr": 0.1111111111111111,
-      "position": 7.777777777777778
+      "impressions": 10,
+      "ctr": 0.1,
+      "position": 8
     },
     {
       "keys": [
@@ -18307,9 +18478,9 @@
         "https://www.twocraftygays.com/product-page/hannah-montana-20th-anniversary-bookmark"
       ],
       "clicks": 1,
-      "impressions": 72,
-      "ctr": 0.013888888888888888,
-      "position": 5.180555555555555
+      "impressions": 74,
+      "ctr": 0.013513513513513514,
+      "position": 5.148648648648648
     },
     {
       "keys": [
@@ -18397,9 +18568,9 @@
         "https://www.twocraftygays.com/product-page/hannah-montana-car-decor-plate"
       ],
       "clicks": 1,
-      "impressions": 116,
-      "ctr": 0.008620689655172414,
-      "position": 11.793103448275861
+      "impressions": 117,
+      "ctr": 0.008547008547008548,
+      "position": 11.777777777777779
     },
     {
       "keys": [
@@ -18550,9 +18721,9 @@
         "https://www.twocraftygays.com/product-page/high-school-musical-air-brush-style-shirt-troy-bolton"
       ],
       "clicks": 1,
-      "impressions": 27,
-      "ctr": 0.037037037037037035,
-      "position": 6.518518518518518
+      "impressions": 28,
+      "ctr": 0.03571428571428571,
+      "position": 6.607142857142857
     },
     {
       "keys": [
@@ -18568,9 +18739,9 @@
         "https://www.twocraftygays.com/product-page/high-school-musical-christmas-stocking"
       ],
       "clicks": 1,
-      "impressions": 62,
-      "ctr": 0.016129032258064516,
-      "position": 5.967741935483871
+      "impressions": 66,
+      "ctr": 0.015151515151515152,
+      "position": 5.848484848484849
     },
     {
       "keys": [
@@ -18730,9 +18901,9 @@
         "https://www.twocraftygays.com/product-page/hilary-duff-luck-or-something-cd-ornament"
       ],
       "clicks": 1,
-      "impressions": 102,
-      "ctr": 0.00980392156862745,
-      "position": 4.372549019607844
+      "impressions": 106,
+      "ctr": 0.009433962264150943,
+      "position": 4.3584905660377355
     },
     {
       "keys": [
@@ -18757,9 +18928,9 @@
         "https://www.twocraftygays.com/product-page/hilary-duff-lucky-me-tour-setlist-20-oz-tumbler"
       ],
       "clicks": 1,
-      "impressions": 4,
-      "ctr": 0.25,
-      "position": 4.25
+      "impressions": 6,
+      "ctr": 0.16666666666666666,
+      "position": 3.8333333333333335
     },
     {
       "keys": [
@@ -18829,9 +19000,9 @@
         "https://www.twocraftygays.com/product-page/hilary-duff-star-dress-shirt"
       ],
       "clicks": 1,
-      "impressions": 9,
-      "ctr": 0.1111111111111111,
-      "position": 10.444444444444445
+      "impressions": 10,
+      "ctr": 0.1,
+      "position": 9.7
     },
     {
       "keys": [
@@ -18928,9 +19099,9 @@
         "https://www.twocraftygays.com/product-page/jonas-brothers-cd-air-freshener"
       ],
       "clicks": 1,
-      "impressions": 305,
-      "ctr": 0.003278688524590164,
-      "position": 9.072131147540984
+      "impressions": 301,
+      "ctr": 0.0033222591362126247,
+      "position": 9.07641196013289
     },
     {
       "keys": [
@@ -18946,9 +19117,9 @@
         "https://www.twocraftygays.com/product-page/jonas-brothers-prayer-candle"
       ],
       "clicks": 1,
-      "impressions": 93,
-      "ctr": 0.010752688172043012,
-      "position": 13.978494623655914
+      "impressions": 96,
+      "ctr": 0.010416666666666666,
+      "position": 13.854166666666666
     },
     {
       "keys": [
@@ -19126,9 +19297,9 @@
         "https://www.twocraftygays.com/product-page/lucky-you-ornament-2027"
       ],
       "clicks": 1,
-      "impressions": 36,
-      "ctr": 0.027777777777777776,
-      "position": 5.833333333333333
+      "impressions": 39,
+      "ctr": 0.02564102564102564,
+      "position": 5.846153846153846
     },
     {
       "keys": [
@@ -19138,6 +19309,15 @@
       "impressions": 34,
       "ctr": 0.029411764705882353,
       "position": 8.147058823529413
+    },
+    {
+      "keys": [
+        "https://www.twocraftygays.com/product-page/mean-girls-prayer-candle-cady-lindsay-lohan"
+      ],
+      "clicks": 1,
+      "impressions": 13,
+      "ctr": 0.07692307692307693,
+      "position": 9.692307692307692
     },
     {
       "keys": [
@@ -19207,9 +19387,9 @@
         "https://www.twocraftygays.com/product-page/nsync-christmas-stocking"
       ],
       "clicks": 1,
-      "impressions": 23,
-      "ctr": 0.043478260869565216,
-      "position": 7.478260869565218
+      "impressions": 24,
+      "ctr": 0.041666666666666664,
+      "position": 7.25
     },
     {
       "keys": [
@@ -19243,9 +19423,9 @@
         "https://www.twocraftygays.com/product-page/nsync-retro-christmas-shirt"
       ],
       "clicks": 1,
-      "impressions": 117,
-      "ctr": 0.008547008547008548,
-      "position": 5.119658119658119
+      "impressions": 121,
+      "ctr": 0.008264462809917356,
+      "position": 5.107438016528926
     },
     {
       "keys": [
@@ -19513,18 +19693,18 @@
         "https://www.twocraftygays.com/product-page/spice-girls-prayer-candle-scary-spice"
       ],
       "clicks": 1,
-      "impressions": 10,
-      "ctr": 0.1,
-      "position": 8.4
+      "impressions": 11,
+      "ctr": 0.09090909090909091,
+      "position": 8.636363636363637
     },
     {
       "keys": [
         "https://www.twocraftygays.com/product-page/spice-girls-prayer-candle-sporty-spice"
       ],
       "clicks": 1,
-      "impressions": 19,
-      "ctr": 0.05263157894736842,
-      "position": 5.2631578947368425
+      "impressions": 20,
+      "ctr": 0.05,
+      "position": 5.25
     },
     {
       "keys": [
@@ -19567,9 +19747,9 @@
         "https://www.twocraftygays.com/product-page/that-s-so-raven-iphone-case"
       ],
       "clicks": 1,
-      "impressions": 67,
-      "ctr": 0.014925373134328358,
-      "position": 7.7164179104477615
+      "impressions": 69,
+      "ctr": 0.014492753623188406,
+      "position": 7.753623188405797
     },
     {
       "keys": [
@@ -19621,9 +19801,9 @@
         "https://www.twocraftygays.com/product-page/throwback-cd-coaster-backstreet-boys-2"
       ],
       "clicks": 1,
-      "impressions": 13,
-      "ctr": 0.07692307692307693,
-      "position": 6.846153846153846
+      "impressions": 14,
+      "ctr": 0.07142857142857142,
+      "position": 7
     },
     {
       "keys": [
@@ -19675,9 +19855,9 @@
         "https://www.twocraftygays.com/product-page/virgin-voyages-can-coolers-last-cruise-before-the-i-do-s"
       ],
       "clicks": 1,
-      "impressions": 7,
-      "ctr": 0.14285714285714285,
-      "position": 6.142857142857143
+      "impressions": 6,
+      "ctr": 0.16666666666666666,
+      "position": 6.833333333333333
     },
     {
       "keys": [
@@ -19693,9 +19873,9 @@
         "https://www.twocraftygays.com/product-page/virgin-voyages-personalized-tumbler-cup-1"
       ],
       "clicks": 1,
-      "impressions": 10,
-      "ctr": 0.1,
-      "position": 7.2
+      "impressions": 9,
+      "ctr": 0.1111111111111111,
+      "position": 6.777777777777778
     },
     {
       "keys": [
@@ -19738,9 +19918,9 @@
         "https://twocraftygays.com/"
       ],
       "clicks": 0,
-      "impressions": 368,
+      "impressions": 369,
       "ctr": 0,
-      "position": 5.983695652173913
+      "position": 5.986449864498645
     },
     {
       "keys": [
@@ -19795,15 +19975,6 @@
       "impressions": 8,
       "ctr": 0,
       "position": 2.625
-    },
-    {
-      "keys": [
-        "https://twocraftygays.com/collections/cadet-kelly"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6
     },
     {
       "keys": [
@@ -19999,9 +20170,9 @@
         "https://twocraftygays.com/products/brendon-urie-prayer-candle-from-panic-at-the-disco"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 7.4
+      "position": 6.75
     },
     {
       "keys": [
@@ -20584,9 +20755,9 @@
         "https://twocraftygays.com/products/disney-cruise-line-personalized-shirt-dream"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 2,
       "ctr": 0,
-      "position": 9.75
+      "position": 9.5
     },
     {
       "keys": [
@@ -20998,9 +21169,9 @@
         "https://twocraftygays.com/products/going-to-disney-personalized-luggage-tag-pluto"
       ],
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 8,
       "ctr": 0,
-      "position": 9
+      "position": 8.625
     },
     {
       "keys": [
@@ -21130,15 +21301,6 @@
     },
     {
       "keys": [
-        "https://twocraftygays.com/products/judge-judy-prayer-candle?variant=53878550167720&country=US&currency=USD"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
-    },
-    {
-      "keys": [
         "https://twocraftygays.com/products/justin-bieber-prayer-candle?variant=53878552297640"
       ],
       "clicks": 0,
@@ -21223,9 +21385,9 @@
         "https://twocraftygays.com/products/lizzie-mcguire-cartoon-halloween-drinking-glass"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 7.6
+      "position": 8
     },
     {
       "keys": [
@@ -21646,9 +21808,9 @@
         "https://twocraftygays.com/products/royal-caribbean-personalized-water-bottle-utopia-of-the-seas"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 9
+      "position": 7
     },
     {
       "keys": [
@@ -22186,7 +22348,7 @@
         "https://www.twocraftygays.com//product-page/camp-rock-tote-bag?currency=USD&utm_medium=cpc&utm_source=google&utm_campaign=Google%20Shopping"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
       "position": 1
     },
@@ -22240,9 +22402,9 @@
         "https://www.twocraftygays.com//product-page/descendants-holographic-magnetic-bookmark?currency=USD&utm_medium=cpc&utm_source=google&utm_campaign=Google%20Shopping"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 3
+      "position": 4
     },
     {
       "keys": [
@@ -22258,18 +22420,18 @@
         "https://www.twocraftygays.com//product-page/emperor-s-new-groove-cd-ornament?currency=USD&utm_medium=cpc&utm_source=google&utm_campaign=Google%20Shopping"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 4
+      "position": 4.166666666666666
     },
     {
       "keys": [
         "https://www.twocraftygays.com//product-page/freaky-friday-cd-ornament?currency=USD&utm_medium=cpc&utm_source=google&utm_campaign=Google%20Shopping"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 1
+      "position": 2.333333333333333
     },
     {
       "keys": [
@@ -22306,6 +22468,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 3
+    },
+    {
+      "keys": [
+        "https://www.twocraftygays.com//product-page/hannah-montana-spiral-notebook?currency=USD&utm_medium=cpc&utm_source=google&utm_campaign=Google%20Shopping"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
     },
     {
       "keys": [
@@ -22600,9 +22771,9 @@
         "https://www.twocraftygays.com//product-page/kimpossible-cd-ornament?currency=USD&utm_medium=cpc&utm_source=google&utm_campaign=Google%20Shopping"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 4
+      "position": 6.5
     },
     {
       "keys": [
@@ -22726,9 +22897,9 @@
         "https://www.twocraftygays.com//product-page/nsync-cd-ornament-no-strings-attached?currency=USD&utm_medium=cpc&utm_source=google&utm_campaign=Google%20Shopping"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 10
+      "position": 7
     },
     {
       "keys": [
@@ -22771,27 +22942,27 @@
         "https://www.twocraftygays.com//product-page/spice-girls-cd-ornament?currency=USD&utm_medium=cpc&utm_source=google&utm_campaign=Google%20Shopping"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 7.6
+      "position": 7.333333333333333
     },
     {
       "keys": [
         "https://www.twocraftygays.com//product-page/tarzan-cd-ornament?currency=USD&utm_medium=cpc&utm_source=google&utm_campaign=Google%20Shopping"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 5,
       "ctr": 0,
-      "position": 2.5
+      "position": 2.4
     },
     {
       "keys": [
         "https://www.twocraftygays.com//product-page/the-devil-wears-prada-spiral-notebook?currency=USD&utm_medium=cpc&utm_source=google&utm_campaign=Google%20Shopping"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 3.5
+      "position": 4.333333333333334
     },
     {
       "keys": [
@@ -22843,7 +23014,7 @@
         "https://www.twocraftygays.com/black-friday"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
       "position": 1
     },
@@ -22861,9 +23032,9 @@
         "https://www.twocraftygays.com/category/2000s-movies"
       ],
       "clicks": 0,
-      "impressions": 304,
+      "impressions": 305,
       "ctr": 0,
-      "position": 2.286184210526316
+      "position": 2.314754098360656
     },
     {
       "keys": [
@@ -22906,9 +23077,9 @@
         "https://www.twocraftygays.com/category/air-fresheners"
       ],
       "clicks": 0,
-      "impressions": 311,
+      "impressions": 313,
       "ctr": 0,
-      "position": 3.620578778135048
+      "position": 3.6613418530351436
     },
     {
       "keys": [
@@ -22996,9 +23167,9 @@
         "https://www.twocraftygays.com/category/blankets"
       ],
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 22,
       "ctr": 0,
-      "position": 7
+      "position": 7.181818181818182
     },
     {
       "keys": [
@@ -23050,9 +23221,9 @@
         "https://www.twocraftygays.com/category/can-coolers"
       ],
       "clicks": 0,
-      "impressions": 35,
+      "impressions": 33,
       "ctr": 0,
-      "position": 3.8857142857142857
+      "position": 3.4545454545454546
     },
     {
       "keys": [
@@ -23122,9 +23293,9 @@
         "https://www.twocraftygays.com/category/christmas"
       ],
       "clicks": 0,
-      "impressions": 48,
+      "impressions": 49,
       "ctr": 0,
-      "position": 2.916666666666667
+      "position": 3.0816326530612246
     },
     {
       "keys": [
@@ -23158,9 +23329,9 @@
         "https://www.twocraftygays.com/category/crewnecks"
       ],
       "clicks": 0,
-      "impressions": 30,
+      "impressions": 31,
       "ctr": 0,
-      "position": 3.933333333333333
+      "position": 4.161290322580645
     },
     {
       "keys": [
@@ -23239,9 +23410,9 @@
         "https://www.twocraftygays.com/category/disney-cruise-line?page=3"
       ],
       "clicks": 0,
-      "impressions": 27,
+      "impressions": 26,
       "ctr": 0,
-      "position": 14
+      "position": 14.115384615384615
     },
     {
       "keys": [
@@ -23266,9 +23437,9 @@
         "https://www.twocraftygays.com/category/dolly-parton"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 5,
       "ctr": 0,
-      "position": 4.333333333333334
+      "position": 5.4
     },
     {
       "keys": [
@@ -23293,18 +23464,18 @@
         "https://www.twocraftygays.com/category/featured-cruise-tumblers"
       ],
       "clicks": 0,
-      "impressions": 121,
+      "impressions": 116,
       "ctr": 0,
-      "position": 19.140495867768596
+      "position": 19.603448275862068
     },
     {
       "keys": [
         "https://www.twocraftygays.com/category/fergie"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 6
+      "position": 4.75
     },
     {
       "keys": [
@@ -23320,7 +23491,7 @@
         "https://www.twocraftygays.com/category/full-price-items"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 7,
       "ctr": 0,
       "position": 1
     },
@@ -23482,9 +23653,9 @@
         "https://www.twocraftygays.com/category/iphone-cases"
       ],
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 19,
       "ctr": 0,
-      "position": 19.666666666666668
+      "position": 20.42105263157895
     },
     {
       "keys": [
@@ -23923,9 +24094,9 @@
         "https://www.twocraftygays.com/category/royal-caribbean"
       ],
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 18,
       "ctr": 0,
-      "position": 8.526315789473685
+      "position": 8.38888888888889
     },
     {
       "keys": [
@@ -24202,9 +24373,9 @@
         "https://www.twocraftygays.com/category/wall-art"
       ],
       "clicks": 0,
-      "impressions": 117,
+      "impressions": 121,
       "ctr": 0,
-      "position": 2.752136752136752
+      "position": 2.6942148760330578
     },
     {
       "keys": [
@@ -24229,9 +24400,9 @@
         "https://www.twocraftygays.com/category/wine-glasses"
       ],
       "clicks": 0,
-      "impressions": 82,
+      "impressions": 78,
       "ctr": 0,
-      "position": 8.390243902439025
+      "position": 8.448717948717949
     },
     {
       "keys": [
@@ -24247,9 +24418,9 @@
         "https://www.twocraftygays.com/category/y2k-disney-channel"
       ],
       "clicks": 0,
-      "impressions": 52,
+      "impressions": 51,
       "ctr": 0,
-      "position": 13.326923076923077
+      "position": 13.235294117647058
     },
     {
       "keys": [
@@ -24535,9 +24706,9 @@
         "https://www.twocraftygays.com/product-page/aaron-carter-prayer-candle"
       ],
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 8.333333333333332
+      "position": 8.714285714285715
     },
     {
       "keys": [
@@ -24607,9 +24778,9 @@
         "https://www.twocraftygays.com/product-page/another-cinderella-story-with-selena-gomez-personalized-tumbler"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 3.6666666666666665
+      "position": 3
     },
     {
       "keys": [
@@ -24832,9 +25003,9 @@
         "https://www.twocraftygays.com/product-page/backstreet-boys-cd-ornament-millennium"
       ],
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 27,
       "ctr": 0,
-      "position": 8.333333333333332
+      "position": 8.37037037037037
     },
     {
       "keys": [
@@ -25165,7 +25336,7 @@
         "https://www.twocraftygays.com/product-page/beyonce-holographic-magnetic-bookmark?utm_source=google&utm_medium=wix_google_feed&utm_campaign=freelistings"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
       "position": 1
     },
@@ -25258,6 +25429,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 14
+    },
+    {
+      "keys": [
+        "https://www.twocraftygays.com/product-page/britney-spears-cd-air-freshener-baby-one-more-time?utm_source=google&utm_medium=wix_google_feed&utm_campaign=freelistings"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
     },
     {
       "keys": [
@@ -25360,15 +25540,6 @@
     },
     {
       "keys": [
-        "https://www.twocraftygays.com/product-page/britney-spears-cd-ornament-oops-i-did-it-again?utm_source=google&utm_medium=wix_google_feed&utm_campaign=freelistings"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1
-    },
-    {
-      "keys": [
         "https://www.twocraftygays.com/product-page/britney-spears-christmas-lightweight-sweatshirt"
       ],
       "clicks": 0,
@@ -25381,9 +25552,9 @@
         "https://www.twocraftygays.com/product-page/britney-spears-christmas-long-sleeve-shirt"
       ],
       "clicks": 0,
-      "impressions": 38,
+      "impressions": 40,
       "ctr": 0,
-      "position": 8.631578947368421
+      "position": 8.55
     },
     {
       "keys": [
@@ -25435,9 +25606,9 @@
         "https://www.twocraftygays.com/product-page/britney-spears-crossroads-shirt"
       ],
       "clicks": 0,
-      "impressions": 62,
+      "impressions": 67,
       "ctr": 0,
-      "position": 3.9516129032258065
+      "position": 4.044776119402985
     },
     {
       "keys": [
@@ -25543,9 +25714,9 @@
         "https://www.twocraftygays.com/product-page/britney-spears-hit-clip-keychain-oops-i-did-it-again"
       ],
       "clicks": 0,
-      "impressions": 82,
+      "impressions": 83,
       "ctr": 0,
-      "position": 8.926829268292682
+      "position": 8.927710843373493
     },
     {
       "keys": [
@@ -25831,9 +26002,9 @@
         "https://www.twocraftygays.com/product-page/britney-spears-retro-tote-bag-90s"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 6,
       "ctr": 0,
-      "position": 11.5
+      "position": 11.333333333333334
     },
     {
       "keys": [
@@ -25885,9 +26056,9 @@
         "https://www.twocraftygays.com/product-page/britney-spears-vintage-shirt"
       ],
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 13,
       "ctr": 0,
-      "position": 7.25
+      "position": 8.384615384615385
     },
     {
       "keys": [
@@ -25900,12 +26071,21 @@
     },
     {
       "keys": [
+        "https://www.twocraftygays.com/product-page/button-packs"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
         "https://www.twocraftygays.com/product-page/cadet-kelly-hat"
       ],
       "clicks": 0,
-      "impressions": 151,
+      "impressions": 154,
       "ctr": 0,
-      "position": 4.543046357615895
+      "position": 4.5649350649350655
     },
     {
       "keys": [
@@ -25993,9 +26173,9 @@
         "https://www.twocraftygays.com/product-page/camp-rock-air-brush-style-shirt?utm_source=google&utm_medium=wix_google_feed&utm_campaign=freelistings"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 2
+      "position": 3
     },
     {
       "keys": [
@@ -26011,9 +26191,9 @@
         "https://www.twocraftygays.com/product-page/camp-rock-cd-holographic-magnetic-bookmark?utm_source=google&utm_medium=wix_google_feed&utm_campaign=freelistings"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 1
+      "position": 2.5
     },
     {
       "keys": [
@@ -26023,6 +26203,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 4
+    },
+    {
+      "keys": [
+        "https://www.twocraftygays.com/product-page/camp-rock-cd-ornament?utm_source=google&utm_medium=wix_google_feed&utm_campaign=freelistings"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
     },
     {
       "keys": [
@@ -26092,18 +26281,18 @@
         "https://www.twocraftygays.com/product-page/camp-rock-spiral-notebook"
       ],
       "clicks": 0,
-      "impressions": 23,
+      "impressions": 24,
       "ctr": 0,
-      "position": 6.086956521739131
+      "position": 6.166666666666667
     },
     {
       "keys": [
         "https://www.twocraftygays.com/product-page/camp-rock-spiral-notebook?utm_source=google&utm_medium=wix_google_feed&utm_campaign=freelistings"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 3
+      "position": 2
     },
     {
       "keys": [
@@ -26146,9 +26335,9 @@
         "https://www.twocraftygays.com/product-page/carnival-cruise-40oz-quencher-tumbler"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 27.666666666666668
+      "position": 37
     },
     {
       "keys": [
@@ -26158,15 +26347,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 1
-    },
-    {
-      "keys": [
-        "https://www.twocraftygays.com/product-page/carnival-cruise-line-personalized-tumbler-cup-tropical"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 24
     },
     {
       "keys": [
@@ -26191,9 +26371,9 @@
         "https://www.twocraftygays.com/product-page/casper-meets-wendy-shirt"
       ],
       "clicks": 0,
-      "impressions": 48,
+      "impressions": 49,
       "ctr": 0,
-      "position": 5.729166666666667
+      "position": 5.795918367346939
     },
     {
       "keys": [
@@ -26209,18 +26389,18 @@
         "https://www.twocraftygays.com/product-page/casper-meets-wendy-shirt-the-good-witch?utm_source=google&utm_medium=wix_google_feed&utm_campaign=freelistings"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 2
+      "position": 1.5
     },
     {
       "keys": [
         "https://www.twocraftygays.com/product-page/casper-meets-wendy-shirt-vhs"
       ],
       "clicks": 0,
-      "impressions": 27,
+      "impressions": 29,
       "ctr": 0,
-      "position": 8.037037037037038
+      "position": 9.10344827586207
     },
     {
       "keys": [
@@ -26236,9 +26416,9 @@
         "https://www.twocraftygays.com/product-page/casper-meets-wendy-sweatshirt-vhs"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 8
+      "position": 12.5
     },
     {
       "keys": [
@@ -26248,6 +26428,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 4
+    },
+    {
+      "keys": [
+        "https://www.twocraftygays.com/product-page/cd-air-freshener-luck-or-something"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
     },
     {
       "keys": [
@@ -26281,9 +26470,9 @@
         "https://www.twocraftygays.com/product-page/cd-ornament-metamorphosis"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 5,
       "ctr": 0,
-      "position": 7
+      "position": 6.4
     },
     {
       "keys": [
@@ -26305,6 +26494,15 @@
     },
     {
       "keys": [
+        "https://www.twocraftygays.com/product-page/cd-ornament-most-wanted?utm_source=google&utm_medium=wix_google_feed&utm_campaign=freelistings"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "keys": [
         "https://www.twocraftygays.com/product-page/celebrity-cruises-personalized-iphone-case"
       ],
       "clicks": 0,
@@ -26317,9 +26515,9 @@
         "https://www.twocraftygays.com/product-page/celebrity-cruises-personalized-luggage-tag"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 1,
       "ctr": 0,
-      "position": 24.5
+      "position": 29
     },
     {
       "keys": [
@@ -26416,9 +26614,9 @@
         "https://www.twocraftygays.com/product-page/cheetah-girls-car-decor-plate"
       ],
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 29,
       "ctr": 0,
-      "position": 9.107142857142858
+      "position": 8.931034482758621
     },
     {
       "keys": [
@@ -26524,9 +26722,9 @@
         "https://www.twocraftygays.com/product-page/cheetah-girls-starbucks-mug"
       ],
       "clicks": 0,
-      "impressions": 67,
+      "impressions": 64,
       "ctr": 0,
-      "position": 9.298507462686567
+      "position": 9.28125
     },
     {
       "keys": [
@@ -26632,18 +26830,18 @@
         "https://www.twocraftygays.com/product-page/cinderella-story-retro-shirt"
       ],
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 8.4
+      "position": 8.272727272727273
     },
     {
       "keys": [
         "https://www.twocraftygays.com/product-page/cinderella-story-retro-shirt-holiday-warehouse"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 10.666666666666666
+      "position": 10.5
     },
     {
       "keys": [
@@ -27412,6 +27610,15 @@
     },
     {
       "keys": [
+        "https://www.twocraftygays.com/product-page/cow-belles-starbucks-tumbler"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
         "https://www.twocraftygays.com/product-page/cruise-40-oz-quencher-tumbler-honeymoon-cruise"
       ],
       "clicks": 0,
@@ -27457,15 +27664,6 @@
     },
     {
       "keys": [
-        "https://www.twocraftygays.com/product-page/cutout-face-personalized-tumbler-green-rings"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 7
-    },
-    {
-      "keys": [
         "https://www.twocraftygays.com/product-page/cutout-face-personalized-tumbler-purple-rings"
       ],
       "clicks": 0,
@@ -27499,15 +27697,6 @@
       "impressions": 4,
       "ctr": 0,
       "position": 8.25
-    },
-    {
-      "keys": [
-        "https://www.twocraftygays.com/product-page/demi-lovato-prayer-candle"
-      ],
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 8.5
     },
     {
       "keys": [
@@ -27583,15 +27772,6 @@
     },
     {
       "keys": [
-        "https://www.twocraftygays.com/product-page/disney-40-oz-quencher-tumbler-drinking-around-the-world"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 12
-    },
-    {
-      "keys": [
         "https://www.twocraftygays.com/product-page/disney-aulani-personalized-iphone-case-beach"
       ],
       "clicks": 0,
@@ -27613,9 +27793,9 @@
         "https://www.twocraftygays.com/product-page/disney-aulani-personalized-iphone-case-moana"
       ],
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 6,
       "ctr": 0,
-      "position": 19.714285714285715
+      "position": 21
     },
     {
       "keys": [
@@ -27631,9 +27811,9 @@
         "https://www.twocraftygays.com/product-page/disney-aulani-personalized-luggage-tag-moana"
       ],
       "clicks": 0,
-      "impressions": 51,
+      "impressions": 50,
       "ctr": 0,
-      "position": 10.215686274509803
+      "position": 10.24
     },
     {
       "keys": [
@@ -27733,15 +27913,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 1
-    },
-    {
-      "keys": [
-        "https://www.twocraftygays.com/product-page/disney-birthday-shirt-brother-of-the-birthday-girl"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
     },
     {
       "keys": [
@@ -27874,9 +28045,9 @@
         "https://www.twocraftygays.com/product-page/disney-channel-2000s-logos-personalized-tumbler-cup"
       ],
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 11,
       "ctr": 0,
-      "position": 8.416666666666668
+      "position": 8.09090909090909
     },
     {
       "keys": [
@@ -28036,9 +28207,9 @@
         "https://www.twocraftygays.com/product-page/disney-channel-throwback-plush-blanket-kimpossible"
       ],
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 16,
       "ctr": 0,
-      "position": 5.266666666666667
+      "position": 5.6875
     },
     {
       "keys": [
@@ -28090,9 +28261,9 @@
         "https://www.twocraftygays.com/product-page/disney-channel-throwback-plush-blanket-wizards-of-waverly-place"
       ],
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 15,
       "ctr": 0,
-      "position": 4.571428571428571
+      "position": 4.4
     },
     {
       "keys": [
@@ -28243,9 +28414,9 @@
         "https://www.twocraftygays.com/product-page/disney-cruise-line-personalized-luggage-tag"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0,
-      "position": 29.333333333333332
+      "position": 13
     },
     {
       "keys": [
@@ -28414,9 +28585,9 @@
         "https://www.twocraftygays.com/product-page/dolly-parton-sweatshirt"
       ],
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 22,
       "ctr": 0,
-      "position": 19.75
+      "position": 20.59090909090909
     },
     {
       "keys": [
@@ -28450,9 +28621,9 @@
         "https://www.twocraftygays.com/product-page/emperor-s-new-groove-musical-magnet"
       ],
       "clicks": 0,
-      "impressions": 78,
+      "impressions": 80,
       "ctr": 0,
-      "position": 11.307692307692308
+      "position": 11.25
     },
     {
       "keys": [
@@ -28513,9 +28684,9 @@
         "https://www.twocraftygays.com/product-page/epcot-shirt-ariel-under-the-influence"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 4
+      "position": 3
     },
     {
       "keys": [
@@ -28582,6 +28753,15 @@
     },
     {
       "keys": [
+        "https://www.twocraftygays.com/product-page/eras-luggage-tag?utm_source=google&utm_medium=wix_google_feed&utm_campaign=freelistings&com_cvv=8fb3d522dc163aeadb66e08cd7450cbbdddc64c6cf2e8891f6d48747c6d56d2c"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "keys": [
         "https://www.twocraftygays.com/product-page/freaky-friday-cd-air-freshener?currency=USD&utm_medium=cpc&utm_source=google&utm_campaign=Google%20Shopping"
       ],
       "clicks": 0,
@@ -28636,6 +28816,15 @@
     },
     {
       "keys": [
+        "https://www.twocraftygays.com/product-page/future-tripping-tank"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "keys": [
         "https://www.twocraftygays.com/product-page/girls-trip-personalized-shirt-1?currency=USD&utm_medium=cpc&utm_source=google&utm_campaign=Google%20Shopping"
       ],
       "clicks": 0,
@@ -28666,9 +28855,9 @@
         "https://www.twocraftygays.com/product-page/goofy-movie-cd-ornament?utm_source=google&utm_medium=wix_google_feed&utm_campaign=freelistings"
       ],
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 12,
       "ctr": 0,
-      "position": 1.9090909090909092
+      "position": 1.8333333333333335
     },
     {
       "keys": [
@@ -28792,9 +28981,9 @@
         "https://www.twocraftygays.com/product-page/hannah-montana-20th-anniversary-shirt-1"
       ],
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 25,
       "ctr": 0,
-      "position": 26.208333333333332
+      "position": 26.32
     },
     {
       "keys": [
@@ -29026,9 +29215,9 @@
         "https://www.twocraftygays.com/product-page/hannah-montana-button-packs-1"
       ],
       "clicks": 0,
-      "impressions": 83,
+      "impressions": 85,
       "ctr": 0,
-      "position": 7
+      "position": 7.117647058823529
     },
     {
       "keys": [
@@ -29059,6 +29248,15 @@
     },
     {
       "keys": [
+        "https://www.twocraftygays.com/product-page/hannah-montana-cd-holographic-magnetic-bookmark"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 8.5
+    },
+    {
+      "keys": [
         "https://www.twocraftygays.com/product-page/hannah-montana-cd-holographic-magnetic-bookmark?utm_source=google&utm_medium=wix_google_feed&utm_campaign=freelistings"
       ],
       "clicks": 0,
@@ -29069,6 +29267,15 @@
     {
       "keys": [
         "https://www.twocraftygays.com/product-page/hannah-montana-cd-ornament?currency=USD&utm_medium=cpc&utm_source=google&utm_campaign=Google%20Shopping"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
+        "https://www.twocraftygays.com/product-page/hannah-montana-cd-ornament?utm_source=google&utm_medium=wix_google_feed&utm_campaign=freelistings"
       ],
       "clicks": 0,
       "impressions": 1,
@@ -29161,9 +29368,9 @@
         "https://www.twocraftygays.com/product-page/hannah-montana-holographic-magnetic-bookmark-concert"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 5
+      "position": 3
     },
     {
       "keys": [
@@ -29206,9 +29413,9 @@
         "https://www.twocraftygays.com/product-page/hannah-montana-iphone-case"
       ],
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 11,
       "ctr": 0,
-      "position": 10.666666666666666
+      "position": 10.545454545454545
     },
     {
       "keys": [
@@ -29266,6 +29473,15 @@
     },
     {
       "keys": [
+        "https://www.twocraftygays.com/product-page/hannah-montana-movie-holographic-magnetic-bookmark"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "keys": [
         "https://www.twocraftygays.com/product-page/hannah-montana-musical-magnet-concert"
       ],
       "clicks": 0,
@@ -29278,9 +29494,9 @@
         "https://www.twocraftygays.com/product-page/hannah-montana-personalized-stemless-wine-glass"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 6.4
+      "position": 6.5
     },
     {
       "keys": [
@@ -29323,9 +29539,9 @@
         "https://www.twocraftygays.com/product-page/hannah-montana-personalized-tumbler-cup"
       ],
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 11,
       "ctr": 0,
-      "position": 7.714285714285714
+      "position": 7.545454545454546
     },
     {
       "keys": [
@@ -29398,15 +29614,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 1
-    },
-    {
-      "keys": [
-        "https://www.twocraftygays.com/product-page/hannah-montana-starbucks-mug"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 28
     },
     {
       "keys": [
@@ -29575,9 +29782,9 @@
         "https://www.twocraftygays.com/product-page/hd-dignity-shirt"
       ],
       "clicks": 0,
-      "impressions": 64,
+      "impressions": 65,
       "ctr": 0,
-      "position": 9.890625
+      "position": 9.923076923076923
     },
     {
       "keys": [
@@ -29746,9 +29953,9 @@
         "https://www.twocraftygays.com/product-page/hd-inspired-catastrophe-shirt"
       ],
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 14,
       "ctr": 0,
-      "position": 3.3846153846153846
+      "position": 3.642857142857143
     },
     {
       "keys": [
@@ -29899,7 +30106,7 @@
         "https://www.twocraftygays.com/product-page/hd-inspired-holiday-things-ornament-1"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
       "position": 1
     },
@@ -30115,9 +30322,9 @@
         "https://www.twocraftygays.com/product-page/hd-inspired-self-titled-dad-hat"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 14.5
+      "position": 13.4
     },
     {
       "keys": [
@@ -30709,9 +30916,9 @@
         "https://www.twocraftygays.com/product-page/high-school-musical-car-decor-plate-sharpay"
       ],
       "clicks": 0,
-      "impressions": 68,
+      "impressions": 69,
       "ctr": 0,
-      "position": 8.838235294117647
+      "position": 8.72463768115942
     },
     {
       "keys": [
@@ -30898,9 +31105,9 @@
         "https://www.twocraftygays.com/product-page/high-school-musical-prayer-candle-sharpay-evans"
       ],
       "clicks": 0,
-      "impressions": 32,
+      "impressions": 35,
       "ctr": 0,
-      "position": 6.59375
+      "position": 6.628571428571429
     },
     {
       "keys": [
@@ -31312,9 +31519,9 @@
         "https://www.twocraftygays.com/product-page/hilary-duff-cinderella-story-baseball-jersey"
       ],
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 18,
       "ctr": 0,
-      "position": 5.411764705882353
+      "position": 5.722222222222222
     },
     {
       "keys": [
@@ -31384,9 +31591,9 @@
         "https://www.twocraftygays.com/product-page/hilary-duff-dignity-tracklist-shirt"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 8.5
+      "position": 7.333333333333333
     },
     {
       "keys": [
@@ -31528,9 +31735,9 @@
         "https://www.twocraftygays.com/product-page/hilary-duff-holiday-things-ornament-2"
       ],
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 20,
       "ctr": 0,
-      "position": 4.210526315789474
+      "position": 4.2
     },
     {
       "keys": [
@@ -31573,9 +31780,9 @@
         "https://www.twocraftygays.com/product-page/hilary-duff-holiday-things-vintage-shirt"
       ],
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 7.4
+      "position": 7.2727272727272725
     },
     {
       "keys": [
@@ -31780,9 +31987,9 @@
         "https://www.twocraftygays.com/product-page/hilary-duff-lucky-me-tour-ornament-2027"
       ],
       "clicks": 0,
-      "impressions": 73,
+      "impressions": 74,
       "ctr": 0,
-      "position": 6.315068493150685
+      "position": 6.337837837837838
     },
     {
       "keys": [
@@ -32041,9 +32248,9 @@
         "https://www.twocraftygays.com/product-page/hilary-duff-most-wanted-collector-s-edition-shirt"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 4.666666666666666
+      "position": 6.25
     },
     {
       "keys": [
@@ -32122,9 +32329,9 @@
         "https://www.twocraftygays.com/product-page/hilary-duff-raise-your-voice-shirt"
       ],
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 4.888888888888889
+      "position": 4.6
     },
     {
       "keys": [
@@ -32401,9 +32608,9 @@
         "https://www.twocraftygays.com/product-page/hilary-duff-star-dress-tie-dye-shirt"
       ],
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 6.8
+      "position": 7.090909090909091
     },
     {
       "keys": [
@@ -32527,9 +32734,9 @@
         "https://www.twocraftygays.com/product-page/hilary-duff-vintage-2005-tour-shirt"
       ],
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 16,
       "ctr": 0,
-      "position": 7.266666666666667
+      "position": 7.25
     },
     {
       "keys": [
@@ -32563,9 +32770,9 @@
         "https://www.twocraftygays.com/product-page/hilary-duff-vintage-tour-shirt-greenery"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 17.666666666666668
+      "position": 14.5
     },
     {
       "keys": [
@@ -32635,9 +32842,18 @@
         "https://www.twocraftygays.com/product-page/hilary-duff-with-love-aluminum-sign"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 8.666666666666668
+      "position": 8.5
+    },
+    {
+      "keys": [
+        "https://www.twocraftygays.com/product-page/hilary-duff-with-love-pride-shirt"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
     },
     {
       "keys": [
@@ -32653,9 +32869,9 @@
         "https://www.twocraftygays.com/product-page/hilary-duff-you-from-the-honeymoon-shirt"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 8
+      "position": 17.5
     },
     {
       "keys": [
@@ -32770,9 +32986,9 @@
         "https://www.twocraftygays.com/product-page/jennifer-lopez-musical-magnet"
       ],
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 9,
       "ctr": 0,
-      "position": 4.571428571428571
+      "position": 6.222222222222222
     },
     {
       "keys": [
@@ -32842,9 +33058,9 @@
         "https://www.twocraftygays.com/product-page/jonas-brothers-musical-magnet?utm_source=google&utm_medium=wix_google_feed&utm_campaign=freelistings"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 1
+      "position": 1.25
     },
     {
       "keys": [
@@ -33121,9 +33337,9 @@
         "https://www.twocraftygays.com/product-page/lady-gaga-prayer-candle-1"
       ],
       "clicks": 0,
-      "impressions": 88,
+      "impressions": 92,
       "ctr": 0,
-      "position": 20.53409090909091
+      "position": 20.065217391304348
     },
     {
       "keys": [
@@ -33373,9 +33589,9 @@
         "https://www.twocraftygays.com/product-page/lizzie-mcguire-car-coasters"
       ],
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 26,
       "ctr": 0,
-      "position": 5.32
+      "position": 5.153846153846154
     },
     {
       "keys": [
@@ -33634,9 +33850,9 @@
         "https://www.twocraftygays.com/product-page/lizzie-mcguire-hey-now-christmas-crewneck"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 6
+      "position": 5.75
     },
     {
       "keys": [
@@ -33646,15 +33862,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 4
-    },
-    {
-      "keys": [
-        "https://www.twocraftygays.com/product-page/lizzie-mcguire-hey-now-christmas-drinking-glass"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 7
     },
     {
       "keys": [
@@ -33742,9 +33949,9 @@
         "https://www.twocraftygays.com/product-page/lizzie-mcguire-movie-cd-ornament?utm_source=google&utm_medium=wix_google_feed&utm_campaign=freelistings"
       ],
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 23,
       "ctr": 0,
-      "position": 1.9545454545454546
+      "position": 1.9130434782608696
     },
     {
       "keys": [
@@ -34156,9 +34363,9 @@
         "https://www.twocraftygays.com/product-page/madea-personalized-tumbler"
       ],
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 5,
       "ctr": 0,
-      "position": 7.666666666666667
+      "position": 8.2
     },
     {
       "keys": [
@@ -34270,30 +34477,21 @@
     },
     {
       "keys": [
-        "https://www.twocraftygays.com/product-page/mean-girls-prayer-candle-cady-lindsay-lohan"
-      ],
-      "clicks": 0,
-      "impressions": 10,
-      "ctr": 0,
-      "position": 9.6
-    },
-    {
-      "keys": [
         "https://www.twocraftygays.com/product-page/mean-girls-prayer-candle-damian"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 1
+      "position": 9
     },
     {
       "keys": [
         "https://www.twocraftygays.com/product-page/mean-girls-prayer-candle-regina"
       ],
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 18,
       "ctr": 0,
-      "position": 12.470588235294118
+      "position": 12.5
     },
     {
       "keys": [
@@ -34417,9 +34615,9 @@
         "https://www.twocraftygays.com/product-page/miley-cyrus-prayer-candle-1"
       ],
       "clicks": 0,
-      "impressions": 57,
+      "impressions": 58,
       "ctr": 0,
-      "position": 9.421052631578947
+      "position": 9.310344827586206
     },
     {
       "keys": [
@@ -34435,9 +34633,9 @@
         "https://www.twocraftygays.com/product-page/miranda-priestly-from-the-devil-wears-prada-personalized-slim-tumbler-cup"
       ],
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 21,
       "ctr": 0,
-      "position": 17.15
+      "position": 19.333333333333332
     },
     {
       "keys": [
@@ -34483,6 +34681,24 @@
       "impressions": 1,
       "ctr": 0,
       "position": 1
+    },
+    {
+      "keys": [
+        "https://www.twocraftygays.com/product-page/most-wanted-collector-s-edition-shirt"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "keys": [
+        "https://www.twocraftygays.com/product-page/musical-magnet-luck-or-something-wine-o-clock-edition"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9.5
     },
     {
       "keys": [
@@ -34579,9 +34795,9 @@
         "https://www.twocraftygays.com/product-page/nsync-cd-ornament-celebrity"
       ],
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 25,
       "ctr": 0,
-      "position": 9
+      "position": 9.28
     },
     {
       "keys": [
@@ -34624,9 +34840,9 @@
         "https://www.twocraftygays.com/product-page/nsync-christmas-long-sleeve-shirt"
       ],
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 15,
       "ctr": 0,
-      "position": 7.666666666666667
+      "position": 13.666666666666666
     },
     {
       "keys": [
@@ -34642,9 +34858,9 @@
         "https://www.twocraftygays.com/product-page/nsync-christmas-velveteen-plush-blanket"
       ],
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 17,
       "ctr": 0,
-      "position": 10.461538461538462
+      "position": 10.882352941176471
     },
     {
       "keys": [
@@ -34921,9 +35137,9 @@
         "https://www.twocraftygays.com/product-page/nsync-retro-shirt"
       ],
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 15.555555555555555
+      "position": 14.9
     },
     {
       "keys": [
@@ -34957,9 +35173,9 @@
         "https://www.twocraftygays.com/product-page/paris-hilton-prayer-candle-1"
       ],
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 13,
       "ctr": 0,
-      "position": 10.5
+      "position": 10.384615384615385
     },
     {
       "keys": [
@@ -34993,9 +35209,9 @@
         "https://www.twocraftygays.com/product-page/personalized-celebrity-cruise-lanyard"
       ],
       "clicks": 0,
-      "impressions": 31,
+      "impressions": 26,
       "ctr": 0,
-      "position": 10.612903225806452
+      "position": 10.76923076923077
     },
     {
       "keys": [
@@ -35005,15 +35221,6 @@
       "impressions": 10,
       "ctr": 0,
       "position": 16.9
-    },
-    {
-      "keys": [
-        "https://www.twocraftygays.com/product-page/personalized-disney-cruise-lanyard"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6
     },
     {
       "keys": [
@@ -35146,9 +35353,9 @@
         "https://www.twocraftygays.com/product-page/pink-hit-clip-keychain-most-girls"
       ],
       "clicks": 0,
-      "impressions": 37,
+      "impressions": 38,
       "ctr": 0,
-      "position": 4.351351351351351
+      "position": 4.552631578947368
     },
     {
       "keys": [
@@ -35227,9 +35434,9 @@
         "https://www.twocraftygays.com/product-page/princess-cruises-personalized-luggage-tag"
       ],
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 18,
       "ctr": 0,
-      "position": 31.40909090909091
+      "position": 30.833333333333332
     },
     {
       "keys": [
@@ -35299,9 +35506,9 @@
         "https://www.twocraftygays.com/product-page/princess-diaries-christmas-stocking"
       ],
       "clicks": 0,
-      "impressions": 32,
+      "impressions": 34,
       "ctr": 0,
-      "position": 4.375
+      "position": 4.352941176470589
     },
     {
       "keys": [
@@ -35449,6 +35656,15 @@
     },
     {
       "keys": [
+        "https://www.twocraftygays.com/product-page/raise-your-voice-shirt-terry"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
         "https://www.twocraftygays.com/product-page/raise-your-voice-shirt-terry?utm_source=google&utm_medium=wix_google_feed&utm_campaign=freelistings"
       ],
       "clicks": 0,
@@ -35470,9 +35686,9 @@
         "https://www.twocraftygays.com/product-page/reba-prayer-candle"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 9.2
+      "position": 8.5
     },
     {
       "keys": [
@@ -35722,9 +35938,9 @@
         "https://www.twocraftygays.com/product-page/retro-disney-channel-shirt-that-s-so-raven"
       ],
       "clicks": 0,
-      "impressions": 46,
+      "impressions": 47,
       "ctr": 0,
-      "position": 14.152173913043478
+      "position": 14.085106382978724
     },
     {
       "keys": [
@@ -36010,9 +36226,9 @@
         "https://www.twocraftygays.com/product-page/retro-disney-channel-tumbler-kimpossible"
       ],
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 14,
       "ctr": 0,
-      "position": 7.461538461538462
+      "position": 7.642857142857143
     },
     {
       "keys": [
@@ -36181,9 +36397,9 @@
         "https://www.twocraftygays.com/product-page/santa-claus-lane-ornament"
       ],
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 16,
       "ctr": 0,
-      "position": 4.636363636363637
+      "position": 4.5625
     },
     {
       "keys": [
@@ -36226,18 +36442,27 @@
         "https://www.twocraftygays.com/product-page/selena-gomez-cd-air-freshener"
       ],
       "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 12
+    },
+    {
+      "keys": [
+        "https://www.twocraftygays.com/product-page/self-titled-blankets"
+      ],
+      "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 9.5
+      "position": 38.5
     },
     {
       "keys": [
         "https://www.twocraftygays.com/product-page/self-titled-dad-hat"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 8.5
+      "position": 9.666666666666666
     },
     {
       "keys": [
@@ -36313,15 +36538,6 @@
     },
     {
       "keys": [
-        "https://www.twocraftygays.com/product-page/shawn-mendes-prayer-candle"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
-    },
-    {
-      "keys": [
         "https://www.twocraftygays.com/product-page/sister-sister-starbucks-drinking-glass"
       ],
       "clicks": 0,
@@ -36388,7 +36604,7 @@
         "https://www.twocraftygays.com/product-page/so-yesterday-shirt-tie-dye"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
       "position": 5
     },
@@ -36658,9 +36874,9 @@
         "https://www.twocraftygays.com/product-page/stitch-starbucks-drinking-glass"
       ],
       "clicks": 0,
-      "impressions": 50,
+      "impressions": 49,
       "ctr": 0,
-      "position": 11.56
+      "position": 11.591836734693878
     },
     {
       "keys": [
@@ -36694,9 +36910,9 @@
         "https://www.twocraftygays.com/product-page/stitch-starbucks-tumbler"
       ],
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 26,
       "ctr": 0,
-      "position": 14.642857142857142
+      "position": 15
     },
     {
       "keys": [
@@ -36739,9 +36955,9 @@
         "https://www.twocraftygays.com/product-page/stuff-by-hd-logo-boxy-tee"
       ],
       "clicks": 0,
-      "impressions": 35,
+      "impressions": 36,
       "ctr": 0,
-      "position": 2.0285714285714285
+      "position": 2.2777777777777777
     },
     {
       "keys": [
@@ -36784,9 +37000,9 @@
         "https://www.twocraftygays.com/product-page/suite-life-of-zack-and-cody-starbucks-mug"
       ],
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 13.333333333333334
+      "position": 12.9
     },
     {
       "keys": [
@@ -36820,9 +37036,18 @@
         "https://www.twocraftygays.com/product-page/tarzan-cd-ornament"
       ],
       "clicks": 0,
-      "impressions": 48,
+      "impressions": 54,
       "ctr": 0,
-      "position": 10.875
+      "position": 10.685185185185185
+    },
+    {
+      "keys": [
+        "https://www.twocraftygays.com/product-page/tarzan-cd-ornament?utm_source=google&utm_medium=wix_google_feed&utm_campaign=freelistings"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
     },
     {
       "keys": [
@@ -36868,6 +37093,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 4
+    },
+    {
+      "keys": [
+        "https://www.twocraftygays.com/product-page/that-s-so-raven-christmas-lightweight-sweatshirt"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 1
     },
     {
       "keys": [
@@ -38152,9 +38386,9 @@
         "https://www.twocraftygays.com/product-page/vintage-2006-tour-shirt"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 6
+      "position": 6.333333333333333
     },
     {
       "keys": [
@@ -38257,21 +38491,12 @@
     },
     {
       "keys": [
-        "https://www.twocraftygays.com/product-page/virgin-voyages-personalized-luggage-tag"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 12
-    },
-    {
-      "keys": [
         "https://www.twocraftygays.com/product-page/virgin-voyages-personalized-luggage-tag-firework"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 2,
       "ctr": 0,
-      "position": 10.25
+      "position": 12
     },
     {
       "keys": [
@@ -38449,9 +38674,9 @@
         "https://www.twocraftygays.com/product-page/wizards-of-waverly-place-starbucks-mug"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 12
+      "position": 9.666666666666666
     },
     {
       "keys": [
@@ -38611,9 +38836,9 @@
         "https://www.twocraftygays.com/reviews"
       ],
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 4.571428571428571
+      "position": 5.375
     },
     {
       "keys": [
@@ -38648,28 +38873,28 @@
       "keys": [
         "MOBILE"
       ],
-      "clicks": 1909,
-      "impressions": 44389,
-      "ctr": 0.043006150172339996,
-      "position": 6.928608439027687
+      "clicks": 1917,
+      "impressions": 44622,
+      "ctr": 0.042960871319080274,
+      "position": 6.930079333064407
     },
     {
       "keys": [
         "DESKTOP"
       ],
-      "clicks": 359,
-      "impressions": 7768,
-      "ctr": 0.04621524201853759,
-      "position": 10.915036045314109
+      "clicks": 364,
+      "impressions": 7790,
+      "ctr": 0.04672657252888318,
+      "position": 10.873555840821567
     },
     {
       "keys": [
         "TABLET"
       ],
       "clicks": 22,
-      "impressions": 1011,
-      "ctr": 0.021760633036597428,
-      "position": 6.061325420375866
+      "impressions": 1019,
+      "ctr": 0.021589793915603533,
+      "position": 6.071638861629048
     }
   ],
   "countries": [
@@ -38677,19 +38902,19 @@
       "keys": [
         "usa"
       ],
-      "clicks": 1738,
-      "impressions": 39645,
-      "ctr": 0.04383907176188674,
-      "position": 7.21324252743095
+      "clicks": 1749,
+      "impressions": 39838,
+      "ctr": 0.043902806365781415,
+      "position": 7.198955770872032
     },
     {
       "keys": [
         "can"
       ],
-      "clicks": 133,
-      "impressions": 3512,
-      "ctr": 0.03787015945330296,
-      "position": 8.248291571753986
+      "clicks": 134,
+      "impressions": 3532,
+      "ctr": 0.037938844847112116,
+      "position": 8.239807474518686
     },
     {
       "keys": [
@@ -38705,27 +38930,27 @@
         "gbr"
       ],
       "clicks": 58,
-      "impressions": 1113,
-      "ctr": 0.05211141060197664,
-      "position": 8.141958670260557
+      "impressions": 1121,
+      "ctr": 0.05173951828724353,
+      "position": 8.12756467439786
     },
     {
       "keys": [
         "aus"
       ],
       "clicks": 48,
-      "impressions": 3254,
-      "ctr": 0.014751075599262446,
-      "position": 8.628764597418563
+      "impressions": 3258,
+      "ctr": 0.014732965009208104,
+      "position": 8.621240024554941
     },
     {
       "keys": [
         "fra"
       ],
-      "clicks": 41,
-      "impressions": 295,
-      "ctr": 0.13898305084745763,
-      "position": 6.250847457627119
+      "clicks": 42,
+      "impressions": 298,
+      "ctr": 0.14093959731543623,
+      "position": 6.248322147651007
     },
     {
       "keys": [
@@ -38759,9 +38984,9 @@
         "mex"
       ],
       "clicks": 13,
-      "impressions": 213,
-      "ctr": 0.06103286384976526,
-      "position": 8.309859154929576
+      "impressions": 214,
+      "ctr": 0.06074766355140187,
+      "position": 8.25233644859813
     },
     {
       "keys": [
@@ -38777,18 +39002,18 @@
         "esp"
       ],
       "clicks": 9,
-      "impressions": 159,
-      "ctr": 0.05660377358490566,
-      "position": 6.528301886792453
+      "impressions": 163,
+      "ctr": 0.05521472392638037,
+      "position": 6.515337423312883
     },
     {
       "keys": [
         "bra"
       ],
       "clicks": 8,
-      "impressions": 199,
-      "ctr": 0.04020100502512563,
-      "position": 10.949748743718592
+      "impressions": 203,
+      "ctr": 0.03940886699507389,
+      "position": 11.295566502463053
     },
     {
       "keys": [
@@ -38813,9 +39038,9 @@
         "nzl"
       ],
       "clicks": 5,
-      "impressions": 85,
-      "ctr": 0.058823529411764705,
-      "position": 6.364705882352941
+      "impressions": 86,
+      "ctr": 0.05813953488372093,
+      "position": 6.313953488372093
     },
     {
       "keys": [
@@ -38858,18 +39083,18 @@
         "dnk"
       ],
       "clicks": 3,
-      "impressions": 44,
-      "ctr": 0.06818181818181818,
-      "position": 8.136363636363637
+      "impressions": 45,
+      "ctr": 0.06666666666666667,
+      "position": 8.2
     },
     {
       "keys": [
         "pol"
       ],
       "clicks": 3,
-      "impressions": 97,
-      "ctr": 0.030927835051546393,
-      "position": 7.072164948453608
+      "impressions": 98,
+      "ctr": 0.030612244897959183,
+      "position": 7.061224489795919
     },
     {
       "keys": [
@@ -38894,9 +39119,9 @@
         "arg"
       ],
       "clicks": 2,
-      "impressions": 50,
-      "ctr": 0.04,
-      "position": 20.86
+      "impressions": 53,
+      "ctr": 0.03773584905660377,
+      "position": 21.849056603773583
     },
     {
       "keys": [
@@ -38975,9 +39200,9 @@
         "col"
       ],
       "clicks": 1,
-      "impressions": 34,
-      "ctr": 0.029411764705882353,
-      "position": 11.323529411764707
+      "impressions": 35,
+      "ctr": 0.02857142857142857,
+      "position": 12.8
     },
     {
       "keys": [
@@ -39004,25 +39229,25 @@
       "clicks": 1,
       "impressions": 16,
       "ctr": 0.0625,
-      "position": 6.8125
+      "position": 8.125
     },
     {
       "keys": [
         "grc"
       ],
       "clicks": 1,
-      "impressions": 33,
-      "ctr": 0.030303030303030304,
-      "position": 5.787878787878788
+      "impressions": 32,
+      "ctr": 0.03125,
+      "position": 5.65625
     },
     {
       "keys": [
         "ind"
       ],
       "clicks": 1,
-      "impressions": 428,
-      "ctr": 0.002336448598130841,
-      "position": 9.142523364485982
+      "impressions": 431,
+      "ctr": 0.002320185614849188,
+      "position": 9.1415313225058
     },
     {
       "keys": [
@@ -39074,9 +39299,9 @@
         "pak"
       ],
       "clicks": 1,
-      "impressions": 29,
-      "ctr": 0.034482758620689655,
-      "position": 8.482758620689655
+      "impressions": 33,
+      "ctr": 0.030303030303030304,
+      "position": 11.212121212121213
     },
     {
       "keys": [
@@ -39227,9 +39452,9 @@
         "bgr"
       ],
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 16,
       "ctr": 0,
-      "position": 6.533333333333333
+      "position": 6.4375
     },
     {
       "keys": [
@@ -39245,9 +39470,9 @@
         "bhs"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 11
+      "position": 9.5
     },
     {
       "keys": [
@@ -39407,9 +39632,9 @@
         "fin"
       ],
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 13,
       "ctr": 0,
-      "position": 7.75
+      "position": 8.384615384615385
     },
     {
       "keys": [
@@ -39803,9 +40028,9 @@
         "phl"
       ],
       "clicks": 0,
-      "impressions": 140,
+      "impressions": 143,
       "ctr": 0,
-      "position": 12.307142857142857
+      "position": 12.111888111888112
     },
     {
       "keys": [
@@ -39821,9 +40046,9 @@
         "pry"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 5
+      "position": 19.5
     },
     {
       "keys": [
@@ -39875,9 +40100,9 @@
         "srb"
       ],
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 10,
       "ctr": 0,
-      "position": 6.285714285714286
+      "position": 6.4
     },
     {
       "keys": [
@@ -39911,18 +40136,18 @@
         "tca"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 9
+      "position": 8
     },
     {
       "keys": [
         "tha"
       ],
       "clicks": 0,
-      "impressions": 40,
+      "impressions": 41,
       "ctr": 0,
-      "position": 14.2
+      "position": 14.390243902439025
     },
     {
       "keys": [
@@ -39956,9 +40181,9 @@
         "tur"
       ],
       "clicks": 0,
-      "impressions": 63,
+      "impressions": 64,
       "ctr": 0,
-      "position": 11.158730158730158
+      "position": 11.140625
     },
     {
       "keys": [
@@ -40075,27 +40300,27 @@
         "REVIEW_SNIPPET"
       ],
       "clicks": 1,
-      "impressions": 87,
-      "ctr": 0.011494252873563218,
-      "position": 6.413793103448276
+      "impressions": 86,
+      "ctr": 0.011627906976744186,
+      "position": 6.383720930232558
     },
     {
       "keys": [
         "PRODUCT_SNIPPETS"
       ],
-      "clicks": 870,
-      "impressions": 24672,
-      "ctr": 0.03526264591439689,
-      "position": 8.814891374837874
+      "clicks": 874,
+      "impressions": 24802,
+      "ctr": 0.035239093621482136,
+      "position": 8.815619708088057
     },
     {
       "keys": [
         "MERCHANT_LISTINGS"
       ],
-      "clicks": 136,
-      "impressions": 1050,
-      "ctr": 0.1295238095238095,
-      "position": 2.7990476190476192
+      "clicks": 138,
+      "impressions": 1052,
+      "ctr": 0.1311787072243346,
+      "position": 2.8013307984790874
     }
   ]
 }
